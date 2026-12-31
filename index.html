@@ -1,0 +1,540 @@
+
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Happy New Year, My Love ❤️</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow-x: hidden;
+    padding: 30px 0;
+    background: radial-gradient(
+        circle at top,
+        #40203e,
+        #100d1d 65%,
+        #080810
+    );
+    color: white;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* MAIN CARD */
+
+.card {
+    position: relative;
+    width: 90%;
+    max-width: 440px;
+    padding: 40px 28px;
+    text-align: center;
+    background: rgba(255,255,255,0.07);
+    border: 1px solid rgba(255,255,255,0.2);
+    border-radius: 25px;
+    backdrop-filter: blur(15px);
+    box-shadow: 0 0 50px rgba(255,90,160,0.15);
+    z-index: 2;
+}
+
+.subtitle {
+    color: #ffb5d2;
+    letter-spacing: 4px;
+    font-size: 11px;
+    margin-bottom: 15px;
+}
+
+h1 {
+    font-family: 'Great Vibes', cursive;
+    font-size: 48px;
+    color: #ffb8d4;
+    font-weight: normal;
+}
+
+.year {
+    font-size: 65px;
+    font-weight: 600;
+    color: #ffe0a6;
+    text-shadow: 0 0 25px rgba(255,200,120,.5);
+    margin: 5px 0 20px;
+}
+
+/* PHOTO GALLERY */
+
+.photo-container {
+    width: 100%;
+    max-width: 360px;
+    margin: 25px auto;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+    align-items: stretch;
+}
+
+/* PHOTO FRAME */
+
+.photo-frame {
+    width: 100%;
+    aspect-ratio: 4 / 5;
+    padding: 4px;
+    border-radius: 15px;
+
+    background: linear-gradient(
+        135deg,
+        #ffb5d2,
+        #ffe0a6,
+        #ed6299
+    );
+
+    box-shadow: 0 0 20px rgba(255,130,180,0.3);
+    overflow: hidden;
+    transition: all .35s ease;
+}
+
+/* IMAGE SETTINGS */
+
+.photo-frame img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 11px;
+    transition: transform .4s ease;
+}
+
+/* HOVER EFFECT */
+
+.photo-frame:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0 25px rgba(255,130,180,0.6);
+}
+
+.photo-frame:hover img {
+    transform: scale(1.06);
+}
+
+/* PHOTO CAPTION */
+
+.photo-caption {
+    font-size: 11px;
+    color: #ffb5d2;
+    letter-spacing: 1.5px;
+    margin-top: -10px;
+    margin-bottom: 22px;
+}
+
+/* HEART */
+
+.heart {
+    color: #ff729e;
+    font-size: 30px;
+    animation: beat 1s infinite;
+}
+
+.message {
+    font-size: 13px;
+    line-height: 2;
+    color: #f5dfe9;
+    margin: 20px 0;
+}
+
+/* BUTTON */
+
+button {
+    border: none;
+    padding: 13px 28px;
+    border-radius: 30px;
+    color: white;
+    background: linear-gradient(135deg, #ed6299, #a43e78);
+    font-family: inherit;
+    cursor: pointer;
+    transition: .3s;
+    box-shadow: 0 5px 20px #ed629955;
+}
+
+button:hover {
+    transform: scale(1.07);
+    box-shadow: 0 0 25px #ed6299;
+}
+
+/* LOVE LETTER */
+
+.hidden-message {
+    display: none;
+    margin-top: 25px;
+    font-size: 13px;
+    line-height: 2;
+    color: #ffe0ec;
+    animation: fade .8s ease;
+}
+
+.signature {
+    font-family: 'Great Vibes', cursive;
+    font-size: 27px;
+    color: #ffb5d2;
+    margin-top: 20px;
+}
+
+/* FLOATING HEARTS */
+
+.floating-heart {
+    position: fixed;
+    bottom: -30px;
+    color: #ff8bb5;
+    animation: floatUp 7s linear forwards;
+    opacity: .7;
+    pointer-events: none;
+    z-index: 1;
+}
+
+/* ANIMATIONS */
+
+@keyframes beat {
+    50% {
+        transform: scale(1.3);
+    }
+}
+
+@keyframes floatUp {
+    to {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+@keyframes fade {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 480px) {
+
+    .card {
+        padding: 30px 20px;
+    }
+
+    h1 {
+        font-size: 42px;
+    }
+
+    .year {
+        font-size: 55px;
+    }
+
+    .photo-container {
+        gap: 8px;
+    }
+
+    .photo-frame {
+        border-radius: 12px;
+        padding: 3px;
+    }
+
+}
+
+/* SMALL MOBILE */
+
+@media (max-width: 350px) {
+
+    .card {
+        padding: 25px 15px;
+    }
+
+    .photo-container {
+        gap: 6px;
+    }
+
+    .photo-frame {
+        border-radius: 9px;
+        padding: 3px;
+    }
+
+}
+
+/* MUSIC BUTTON */
+
+#musicButton {
+    display: block;
+    position: relative;
+    margin: 0 auto 25px;
+    z-index: 5;
+
+    background: linear-gradient(135deg, #ed6299, #a43e78);
+    color: white;
+    border: 1px solid rgba(255,255,255,0.3);
+    padding: 12px 25px;
+    border-radius: 30px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 11px;
+    cursor: pointer;
+    box-shadow: 0 5px 20px rgba(237,98,153,0.4);
+}
+
+#musicButton:hover {
+    transform: scale(1.07);
+    box-shadow: 0 0 25px #ed6299;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- BACKGROUND MUSIC -->
+
+<audio id="backgroundMusic" loop preload="auto">
+    <source src="song.mp3" type="audio/mpeg">
+</audio>
+
+
+<div class="card">
+
+    <div class="subtitle">
+        A SPECIAL MESSAGE FOR YOU
+    </div>
+
+    <h1>Happy New Year</h1>
+
+    <div class="year">2027</div>
+
+    <!-- MUSIC BUTTON -->
+
+    <button id="musicButton" onclick="toggleMusic()">
+        ♫ Play Our Song ♡
+    </button>
+
+    <!-- PHOTO GALLERY -->
+
+    <div class="photo-container">
+
+        <div class="photo-frame">
+            <img src="photo1.png" alt="Our Memory 1">
+        </div>
+
+        <div class="photo-frame">
+            <img src="photo2.png" alt="Our Memory 2">
+        </div>
+
+        <div class="photo-frame">
+            <img src="photo3.png" alt="Our Memory 3">
+        </div>
+
+        <div class="photo-frame">
+            <img src="photo4.png" alt="Our Memory 4">
+        </div>
+
+        <div class="photo-frame">
+            <img src="photo5.png" alt="Our Memory 5">
+        </div>
+
+        <div class="photo-frame">
+            <img src="photo6.png" alt="Our Memory 6">
+        </div>
+
+    </div>
+
+    <div class="photo-caption">
+        ♡ MEMORIES IN 2026 ♡
+    </div>
+
+    <div class="heart">♥</div>
+
+    <div class="message">
+
+        New year, New chapter,<br>
+        and new beautiful reason<br>
+        to love you even more, and to hold each other.
+
+        <br><br>
+
+        Semoga di tahun yang baru ini<br>
+        kita tetap bersama & membuat banyak kenangan indah.
+
+    </div>
+
+    <button id="letterButton" onclick="openMessage()">
+        Open My Letter ♡
+    </button>
+
+    <!-- LOVE LETTER -->
+
+    <div class="hidden-message" id="letter">
+
+        My Dearest Love,
+
+        <br><br>
+
+        Terima kasih telah menjadi bagian
+        terindah di tahun ini.
+
+        <br><br>
+
+        I hope this new year brings you so much happiness,
+        good things, good vibes, and everything you've
+        been praying for.
+
+        Please always remember that you have me cheering
+        for you, supporting you, and loving you in every
+        possible way.
+
+        <br><br>
+
+        I don't need a perfect year,<br>
+        I just need another year with you in it.<br>
+
+        Let's make more beautiful memories together.<br>
+        I love you, always. ❤️
+
+        <br><br>
+
+        I hope I get to spend every moment
+        in this year with you.
+
+        <div class="signature">
+            Forever Yours ♡
+        </div>
+
+    </div>
+
+</div>
+
+
+<script>
+
+// OPEN AND CLOSE LETTER
+
+function openMessage() {
+
+    const letter = document.getElementById("letter");
+    const button = document.getElementById("letterButton");
+
+    if (letter.style.display === "block") {
+
+        letter.style.display = "none";
+        button.innerHTML = "Open My Letter ♡";
+
+    } else {
+
+        letter.style.display = "block";
+        button.innerHTML = "Close My Letter ♡";
+
+    }
+
+}
+
+
+// FLOATING HEARTS ANIMATION
+
+function createHeart() {
+
+    const heart = document.createElement("div");
+
+    heart.className = "floating-heart";
+    heart.innerHTML = "♥";
+
+    heart.style.left = Math.random() * 100 + "vw";
+
+    heart.style.fontSize =
+        (12 + Math.random() * 20) + "px";
+
+    heart.style.animationDuration =
+        (5 + Math.random() * 5) + "s";
+
+    document.body.appendChild(heart);
+
+    setTimeout(() => {
+        heart.remove();
+    }, 10000);
+
+}
+
+setInterval(createHeart, 500);
+
+
+// BACKGROUND MUSIC
+
+const backgroundMusic = document.getElementById("backgroundMusic");
+const musicButton = document.getElementById("musicButton");
+
+async function toggleMusic() {
+
+    if (backgroundMusic.paused) {
+
+        try {
+
+            await backgroundMusic.play();
+
+            musicButton.innerHTML = "♫ Pause Our Song ♡";
+
+        } catch (error) {
+
+            console.error("Music Error:", error);
+
+            alert("Musik gagal diputar. Pastikan file song.mp3 tersedia di folder yang sama dengan index.html.");
+
+        }
+
+    } else {
+
+        backgroundMusic.pause();
+
+        musicButton.innerHTML = "♫ Play Our Song ♡";
+
+    }
+
+}
+
+
+// MUSIC STATUS
+
+backgroundMusic.addEventListener("play", function() {
+
+    musicButton.innerHTML = "♫ Pause Our Song ♡";
+
+});
+
+backgroundMusic.addEventListener("pause", function() {
+
+    musicButton.innerHTML = "♫ Play Our Song ♡";
+
+});
+
+backgroundMusic.addEventListener("ended", function() {
+
+    musicButton.innerHTML = "♫ Play Our Song ♡";
+
+});
+
+backgroundMusic.addEventListener("error", function() {
+
+    console.error("File song.mp3 tidak ditemukan atau tidak dapat diputar.");
+
+});
+
+</script>
+
+</body>
+</html>
